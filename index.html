@@ -46,6 +46,12 @@ nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
 
 .nb{white-space:nowrap}
 
+.wx{display:block;width:100%;height:42px;padding:0;border:0;border-bottom:1px solid #e6d6b2;background:#fbf6ec;color:var(--n);font:500 15px Onest,system-ui,sans-serif;overflow:hidden;cursor:pointer;text-align:left}.wx[hidden]{display:none}.wx:focus-visible{outline-offset:-3px}
+.wr{display:inline-flex;white-space:nowrap;will-change:transform}.wi{display:inline-flex;align-items:center;gap:8px;padding-inline:20px;flex:none}.wi+.wi{border-left:1px solid #d3b06a}.wi>b{font-weight:800}.wi>span+span{color:var(--m);margin-left:6px}
+.wi.src{font-size:13px;color:var(--m)}.wi+.wi,.wr .src+.wi{border-left:1px solid #d3b06a}
+.wi svg{width:21px;fill:none;stroke:#b98527;stroke-width:1.800;stroke-linecap:round;stroke-linejoin:round}
+.run .wr{animation:wx linear infinite}.wx.stop .wr,.wx:focus-visible .wr{animation-play-state:paused}@media(hover:hover){.wx:hover .wr{animation-play-state:paused}}@keyframes wx{to{transform:translateX(var(--w))}}
+@media(prefers-reduced-motion:reduce){.run .wr{animation:none}.wx{overflow-x:auto}}
 .hero{position:relative;background:var(--n);color:#fff;isolation:isolate}
 .hero>img{position:absolute;z-index:-1;right:0;top:0;width:50%;height:100%;object-fit:cover;object-position:50% 38%;-webkit-mask:linear-gradient(90deg,#0000,#000 34%);mask:linear-gradient(90deg,#0000,#000 34%)}
 .hero:after{content:"";position:absolute;inset:auto 0 0;height:24%;z-index:-1;background:linear-gradient(#0d265700,#0d2657)}
@@ -187,6 +193,7 @@ form{padding:12px;gap:8px}#find label:has(input){grid-column:1/-1}select,input{p
 <header><div class="w"><a class="nm" href="#top">Risola Turizm<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9 2A8 8 0 1 0 18 12.500 7 7 0 0 1 9 2Z"/><path d="m14.500 3 .9 2.100 2.100.9-2.100.9-.9 2.100-.9-2.100-2.100-.9 2.100-.9Z"/></svg></a>
 <nav aria-label="Asosiy menyu"><a href="#turlar">Turlar</a><a href="#paket">Paket</a><a href="#hotel">Mehmonxonalar</a><a href="#savol">Savollar</a><a href="#aloqa">Aloqa</a></nav><div class="lng"><a href="index.html" hreflang="uz" lang="uz" aria-current="page" aria-label="O‘zbekcha">UZ</a><a href="ru.html" hreflang="ru" lang="ru" aria-label="Русский">RU</a></div><a class="tel" href="tel:+998781134444">78 113 44 44</a>
 <details class="mm"><summary aria-label="Menyu"><i></i></summary><div><a href="#turlar">Turlar</a><a href="#paket">Paket</a><a href="#hotel">Mehmonxonalar</a><a href="#savol">Savollar</a><a href="#aloqa">Aloqa</a></div></details></div></header>
+<button type="button" class="wx" id="wx" aria-label="Madina va Makkada ob-havo. Bosib to‘xtating yoki davom ettiring" title="Bosib to‘xtating yoki davom ettiring"><span class="wr"><span class="wi">Madina va Makkada ob-havo</span></span></button>
 <main id="top">
 <div class="hero"><img src="img/hero.jpg" alt="Madinadagi Masjid an-Nabaviy" fetchpriority="high"><div class="w"><h1>Madinaga <span class="nb">to‘g‘ridan-to‘g‘ri</span> reys bilan Umra safari</h1><p>Namangan va Toshkentdan guruh bilan safar. Viza, chipta, mehmonxona, taom va shifokor paketga kiradi.</p>
 <form id="find" class="ask" novalidate aria-labelledby="fh"><div class="fh"><h2 id="fh">Ariza qoldiring</h2><p>Menejer siz bilan bog‘lanadi</p></div><label for="n1"><span>Ismingiz</span><input id="n1" type="text" autocomplete="name" maxlength="60" aria-describedby="e1"></label><label for="p1"><span>Telefon raqamingiz</span><input id="p1" type="tel" inputmode="tel" autocomplete="tel" maxlength="22" value="+998 " aria-describedby="e1"></label><label for="f1"><span>Uchish shahri</span><select id="f1"><option>Namangan</option><option>Toshkent</option></select></label><label for="f3"><span>Uchish sanasi</span><select id="f3"><option>Farqi yo‘q</option></select></label><button class="btn">Ariza qoldirish</button><p class="er" id="e1" role="alert"></p></form></div></div>
@@ -211,7 +218,7 @@ form{padding:12px;gap:8px}#find label:has(input){grid-column:1/-1}select,input{p
 <div class="dfoot"><p>1 kishi, 4 o‘rinli xona<b id="dpr"></b></p><button type="button" class="btn" id="dask">Ariza qoldirish</button></div><button type="button" class="x" id="dx" aria-label="Yopish">×</button></dialog>
 <dialog id="dlg" aria-labelledby="dt"><form id="ask2" class="ask" novalidate><div class="fh"><h2 id="dt">Ariza qoldiring</h2><p>Menejer siz bilan bog‘lanadi</p><p id="sum"></p></div><label for="n2"><span>Ismingiz</span><input id="n2" type="text" autocomplete="name" maxlength="60" aria-describedby="e2"></label><label for="p2"><span>Telefon raqamingiz</span><input id="p2" type="tel" inputmode="tel" autocomplete="tel" maxlength="22" value="+998 " aria-describedby="e2"></label><button class="btn">Ariza qoldirish</button><p class="er" id="e2" role="alert"></p></form>
 <div id="send" hidden><h2 id="dt2">Arizani yuboring</h2><p id="dp">«SMS yuborish» tugmasini bosing. Menejer arizani olib, siz bilan bog‘lanadi.</p><pre id="txt"></pre><div class="cta"><a class="btn" id="sms" href="sms:+998918134444">SMS yuborish</a><button type="button" class="ghost" id="copy">Nusxa olish</button><a class="ghost" href="tel:+998781134444">Qo‘ng‘iroq qilish</a></div></div><button type="button" class="x" id="x" aria-label="Yopish">×</button></dialog>
-<script>{const T={"any": "Farqi yo‘q", "msg": "Assalomu alaykum! Umra safari bo‘yicha ariza.", "copied": "Nusxa olindi", "copy": "Nusxa olish", "f1": "Uchish shahri", "f3": "Uchish sanasi", "tn": "Ism", "tl": "Telefon", "en": "Ismingizni yozing.", "ep": "Telefon raqamini to‘liq yozing, masalan: +998 90 123 45 67.", "dh": "Arizani yuboring", "dp": "«SMS yuborish» tugmasini bosing. Menejer arizani olib, siz bilan bog‘lanadi.", "okh": "Arizangiz qabul qilindi", "okp": "Menejer siz bilan bog‘lanadi.", "wait": "Yuborilmoqda…", "hook": "", "lang": "uz", "dates": ["2027-01-05", "2027-01-12", "2027-01-19", "2027-01-26", "2027-02-02", "2027-02-09", "2027-02-16", "2027-02-23", "2027-03-02"], "tt": "{c}dan Umra", "gen": ["Namangan", "Toshkent"]};
+<script>{const T={"any": "Farqi yo‘q", "msg": "Assalomu alaykum! Umra safari bo‘yicha ariza.", "copied": "Nusxa olindi", "copy": "Nusxa olish", "f1": "Uchish shahri", "f3": "Uchish sanasi", "tn": "Ism", "tl": "Telefon", "en": "Ismingizni yozing.", "ep": "Telefon raqamini to‘liq yozing, masalan: +998 90 123 45 67.", "dh": "Arizani yuboring", "dp": "«SMS yuborish» tugmasini bosing. Menejer arizani olib, siz bilan bog‘lanadi.", "okh": "Arizangiz qabul qilindi", "okp": "Menejer siz bilan bog‘lanadi.", "wait": "Yuborilmoqda…", "hook": "", "wx": {"t": "Madina va Makkada ob-havo", "med": "Madina", "mak": "Makka", "now": "hozir", "tom": "ertaga", "wind": "shamol", "ms": "m/s", "pause": "Bosib to‘xtating yoki davom ettiring", "sky": {"clear": "ochiq", "fair": "deyarli ochiq", "partly": "o‘zgaruvchan bulutli", "cloudy": "bulutli", "fog": "tuman", "rain": "yomg‘ir", "thunder": "momaqaldiroq", "snow": "qor"}}, "lang": "uz", "dates": ["2027-01-05", "2027-01-12", "2027-01-19", "2027-01-26", "2027-02-02", "2027-02-09", "2027-02-16", "2027-02-23", "2027-03-02"], "tt": "{c}dan Umra", "gen": ["Namangan", "Toshkent"]};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const now=new Date().toLocaleDateString('sv',{timeZone:'Asia/Tashkent'});
 const cards=$$('.tour');
@@ -274,6 +281,30 @@ $$('.car').forEach(h=>{const r=h.querySelector('.rail'),p=h.querySelector('.prev
   const s=()=>{p.disabled=r.scrollLeft<4;n.disabled=r.scrollLeft+r.clientWidth>r.scrollWidth-4;h.classList.toggle('fit',r.scrollWidth<=r.clientWidth+4)};
   r.onscroll=s;new ResizeObserver(s).observe(r);r.querySelectorAll('img').forEach(i=>i.addEventListener('load',s))});
 $$('.mm a').forEach(a=>a.onclick=()=>$('.mm').open=false);
+
+// Бегущая строка: погода в Медине и Мекке, обновляется раз в 30 минут
+(()=>{const box=$('#wx'),X=T.wx,C={med:[24.47,39.61],mak:[21.42,39.83]},KEY='wx1',HALF=18e5;
+  const day=t=>new Date(t).toLocaleDateString('sv',{timeZone:'Asia/Riyadh'}),deg=v=>{const r=Math.round(v);return (r>0?'+':r<0?'−':'')+Math.abs(r)+'°'};
+  const kind=s=>/thunder/.test(s)?'thunder':/snow|sleet/.test(s)?'snow':/rain/.test(s)?'rain':/fog/.test(s)?'fog':/^clearsky/.test(s)?'clear':/^fair/.test(s)?'fair':/^partly/.test(s)?'partly':'cloudy';
+  const sun='<circle cx="12" cy="12" r="5"/><path d="M12 1.500v3M12 19.500v3M1.500 12h3M19.500 12h3M4.600 4.600l2.100 2.100M17.300 17.300l2.100 2.100M4.600 19.400l2.100-2.100M17.300 6.700l2.100-2.100"/>',moon='<path d="M10 3a9 9 0 1 0 11 11 7.500 7.500 0 0 1-11-11Z"/>',cl='<path d="M7 17a4 4 0 0 1 .3-8A5.500 5.500 0 0 1 18 10.500a3.300 3.300 0 0 1-.5 6.500Z"/>';
+  const icon=(k,s)=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+(k==='clear'||k==='fair'?(/night/.test(s)?moon:sun):cl+(k==='rain'||k==='thunder'||k==='snow'?'<path d="M8 20l-1 2M12.500 20l-1 2M17 20l-1 2"/>':''))+'</svg>';
+  const pick=j=>{const s=j.properties.timeseries,now=Date.now(),a=s.filter(x=>Date.parse(x.time)<=now).pop()||s[0],d=a.data,i=d.instant.details,n=(d.next_1_hours||d.next_6_hours||d.next_12_hours).summary.symbol_code;
+    const tm=s.filter(x=>day(x.time)===day(now+864e5)).map(x=>x.data.instant.details.air_temperature);
+    return {t:i.air_temperature,w:i.wind_speed,s:n,lo:Math.min(...tm),hi:Math.max(...tm)}};
+  const show=o=>{const part=['med','mak'].map(c=>{const w=o[c],k=kind(w.s);return `<span class="wi"><b>${X[c]}</b>${icon(k,w.s)}<span>${X.now} <b>${deg(w.t)}</b>, ${X.sky[k]}, ${X.wind} ${Math.round(w.w)} ${X.ms}</span>${isFinite(w.lo)?`<span>${X.tom} ${deg(w.lo)} … ${deg(w.hi)}</span>`:''}</span>`}).join('')+'<span class="wi src">MET Norway</span>';
+    box.innerHTML=`<span class="wr">${part}</span>`;const r=box.firstChild,w=r.scrollWidth,k=Math.ceil(box.clientWidth/w)+1;
+    // копии для непрерывного движения: сдвиг ровно на ширину одной
+    r.innerHTML=part.repeat(k);r.style.setProperty('--w',-w+'px');r.style.animationDuration=w/45+'s';box.classList.add('run');
+    box.setAttribute('aria-label',X.t+'. '+['med','mak'].map(c=>`${X[c]}: ${deg(o[c].t)}, ${X.sky[kind(o[c].s)]}`).join('. ')+'. '+X.pause)};
+  let last=0;
+  const load=async()=>{let old;try{old=JSON.parse(localStorage.getItem(KEY))}catch{}
+    if(old&&Date.now()-old.at<HALF){last=old.at;return show(old)}
+    try{const g=async([a,b])=>{const r=await fetch(`https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=${a}&lon=${b}`,{signal:AbortSignal.timeout(12000)});if(!r.ok)throw 0;return pick(await r.json())};
+      const [med,mak]=await Promise.all([g(C.med),g(C.mak)]),o={at:Date.now(),med,mak};last=o.at;try{localStorage.setItem(KEY,JSON.stringify(o))}catch{}box.hidden=false;show(o)}
+    catch{if(old&&Date.now()-old.at<108e5)show(old);else box.hidden=true}};
+  box.onclick=()=>box.classList.toggle('stop');
+  load();setInterval(()=>{if(!document.hidden)load()},HALF);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-last>HALF)load()})})();
 }</script>
 </body>
 </html>
